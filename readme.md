@@ -1,4 +1,4 @@
-# Project Title
+# Embeddings
 
 Laboratorio sobre tokenización, ventanas deslizantes y construcción de embeddings para LLMs usando PyTorch y `tiktoken`, con el texto `the-verdict.txt` como corpus. El proyecto incluye un notebook base `lab2.ipynb` y un notebook `embeddings.ipynb` donde se implementan y analizan: token IDs, dataset para next-token prediction, embeddings de token y de posición, y un experimento sobre el efecto de `max_length` y `stride`.
 
